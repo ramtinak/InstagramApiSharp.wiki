@@ -1,0 +1,1 @@
+For upload photo, you can check [Upload photo example class](https://github.com/ramtinak/InstagramApiSharp/blob/master/Examples/Samples/UploadPhoto.cs)
