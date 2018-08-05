@@ -1,0 +1,1 @@
+Check [Comment example class](https://github.com/ramtinak/InstagramApiSharp/blob/master/Examples/Samples/CommentMedia.cs).
