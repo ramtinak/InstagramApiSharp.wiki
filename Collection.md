@@ -1,0 +1,1 @@
+Check [Collection example class](https://github.com/ramtinak/InstagramApiSharp/blob/master/Examples/Samples/CollectionSample.cs).
