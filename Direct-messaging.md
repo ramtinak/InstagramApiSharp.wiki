@@ -1,0 +1,3 @@
+You can get inbox, get ranked recipients, send message and...
+
+[Direct messaging example class](https://github.com/ramtinak/InstagramApiSharp/blob/master/Examples/Samples/Messaging.cs)
