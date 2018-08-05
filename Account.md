@@ -1,0 +1,1 @@
+Account functions is in ```c# _instaApi.AccountProcessor``` 
