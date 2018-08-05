@@ -1,0 +1,1 @@
+With [InstagramApiSharp](https://github.com/ramtinak/InstagramApiSharp/) has all live functions, you can check [example class](https://github.com/ramtinak/InstagramApiSharp/blob/master/Examples/Samples/Live.cs).
