@@ -1,0 +1,1 @@
+You can check [Story example class](https://github.com/ramtinak/InstagramApiSharp/blob/master/Examples/Samples/Stories.cs).
