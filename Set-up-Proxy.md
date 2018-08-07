@@ -36,7 +36,7 @@ var InstaApi = InstaApiBuilder.CreateBuilder()
                 .Build();
 ```
 
-using your custom HttpClient:
+using HttpClient:
 ```C#
 var httpClient = new HttpClient(handler: httpClientHandler, disposeHandler: true);
 var InstaApi = InstaApiBuilder.CreateBuilder()
