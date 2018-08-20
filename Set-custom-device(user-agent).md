@@ -44,7 +44,7 @@ var device = new AndroidDevice
     FirmwareType = "user"
 };
 ```
-Setting up:
+Usage:
 ```C#
 var InstaApi = InstaApiBuilder.CreateBuilder()
     .SetUser(userSession)
