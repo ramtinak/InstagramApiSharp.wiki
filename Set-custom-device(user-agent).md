@@ -9,7 +9,7 @@ Here is an example of an device object:
 var device = new AndroidDevice
 {
     // Device name
-    AndroidBoardName = "HUAWEI/HONOR",
+    AndroidBoardName = "HONOR",
     // Device brand
     DeviceBrand = "HUAWEI",
     // Hardware manufacturer
