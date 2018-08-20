@@ -33,7 +33,7 @@ var device = new AndroidDevice
     // Dpi
     Dpi = "480dpi",
     // Device brand/android board name/device model : android version/hardware model/95414346:user/release-keys
-    FirmwareFingerprint = "HUAWEI/HONOR/PRA-LA1:7.0.0/hi6250/95414346:user/release-keys",
+    FirmwareFingerprint = "HUAWEI/HONOR/PRA-LA1:7.0/hi6250/95414346:user/release-keys",
     // don't change this
     AndroidBootloader = "4.23",
     // don't change this
