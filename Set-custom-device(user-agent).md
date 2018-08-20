@@ -46,7 +46,7 @@ var device = new AndroidDevice
 ```
 Setting up:
 ```C#
-InstaApi = InstaApiBuilder.CreateBuilder()
+var InstaApi = InstaApiBuilder.CreateBuilder()
     .SetUser(userSession)
     // Set up device
     .SetDevice(device)
