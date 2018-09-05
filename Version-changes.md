@@ -1,3 +1,9 @@
+v1.0.4.7
+- [Add] Placeholder support for direct threads
+- [Add] some other info to InstaUserInfo [thx to @GormYa]
+- [Move] InstagramApiSharp to src folder
+- [Move] examples projects to samples folder
+
 v1.0.4.6
 - [Add] ActionLog support for direct threads
 - [Add] Profile support for direct threads
