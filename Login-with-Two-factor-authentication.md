@@ -1,1 +1,1 @@
-You can check [TwoFactorSample](https://github.com/ramtinak/InstagramApiSharp/tree/master/TwoFactorSample) to see how you can use two factor login.
+You can check [TwoFactorSample](https://github.com/ramtinak/InstagramApiSharp/tree/master/samples/TwoFactorSample) to see how you can use two factor login.
