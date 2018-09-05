@@ -1,1 +1,1 @@
-For upload video, you can check [Upload video example class](https://github.com/ramtinak/InstagramApiSharp/blob/master/Examples/Samples/UploadVideo.cs).
+For upload video, you can check [Upload video example class](https://github.com/ramtinak/InstagramApiSharp/blob/master/samples/Examples/Samples/UploadVideo.cs).
