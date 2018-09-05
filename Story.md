@@ -1,1 +1,1 @@
-You can check [Story example class](https://github.com/ramtinak/InstagramApiSharp/blob/master/Examples/Samples/Stories.cs).
+You can check [Story example class](https://github.com/ramtinak/InstagramApiSharp/blob/master/samples/Examples/Samples/Stories.cs).
