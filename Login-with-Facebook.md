@@ -1,2 +1,2 @@
 You can login with Facebook via [InstagramApiSharp](https://github.com/ramtinak/InstagramApiSharp/).
-I've added an example project you can check it: [FacebookLoginExample](https://github.com/ramtinak/InstagramApiSharp/tree/master/FacebookLoginExample)
+I've added an example project you can check it: [FacebookLoginExample](https://github.com/ramtinak/InstagramApiSharp/tree/master/samples/FacebookLoginExample)
