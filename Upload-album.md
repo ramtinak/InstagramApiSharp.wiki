@@ -1,1 +1,1 @@
-For upload album(videos and photos together) check [Upload album example class](https://github.com/ramtinak/InstagramApiSharp/blob/master/Examples/Samples/UploadAlbum.cs).
+For upload album(videos and photos together) check [Upload album example class](https://github.com/ramtinak/InstagramApiSharp/blob/master/samples/Examples/Samples/UploadAlbum.cs).
