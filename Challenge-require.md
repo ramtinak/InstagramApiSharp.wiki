@@ -1,2 +1,2 @@
 You can pass challenge require with [InstagramApiSharp](https://github.com/ramtinak/InstagramApiSharp/).
-You can check challenge functions and example project: [ChallengeRequireExample](https://github.com/ramtinak/InstagramApiSharp/tree/master/ChallengeRequireExample).
+You can check challenge functions and example project: [ChallengeRequireExample](https://github.com/ramtinak/InstagramApiSharp/tree/master/samples/ChallengeRequireExample).
