@@ -1,3 +1,9 @@
+v1.0.4.9
+- [Bugfix] for highlight
+
+v1.0.4.8
+- [Add] Highlight support (create, delete, get) to StoryProcessor
+
 v1.0.4.7
 - [Add] Placeholder support for direct threads
 - [Add] some other info to InstaUserInfo [thx to @GormYa]
