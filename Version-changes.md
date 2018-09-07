@@ -1,3 +1,10 @@
+v1.0.5.0
+- [Add] link support for direct threads
+- [Add] Send link as direct message
+- [Add] location support for direct threads
+- [Add] Send location as direct message
+- [Bugfix] for SendDirectProfileAsync
+
 v1.0.4.9
 - [Bugfix] for highlight
 
