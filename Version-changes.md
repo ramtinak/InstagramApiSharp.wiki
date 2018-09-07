@@ -1,3 +1,16 @@
+v1.0.5.3
+- [Update] GetRequestForEditProfileAsync in AccountProcessor
+- [Update] EditProfileAsync parameters, please check updated [samples/Examples/Samples/Account.cs](https://github.com/ramtinak/InstagramApiSharp/blob/master/samples/Examples/Samples/Account.cs#L71)
+- [Add] Set biography (support hashtags and user mention) in AccountProcessor
+- [Add] Send disappering video to direct thread
+- [Cleanup] some classes and functions
+
+v1.0.5.2
+- [Add] More properties for InstaStoryLocation (Positioning properties)
+
+v1.0.5.1
+- [Add] StoryCTA Added. This used for stories with links in see more.
+
 v1.0.5.0
 - [Add] link support for direct threads
 - [Add] Send link as direct message
