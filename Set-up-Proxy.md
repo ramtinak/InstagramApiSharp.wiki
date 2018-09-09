@@ -38,10 +38,16 @@ var InstaApi = InstaApiBuilder.CreateBuilder()
 
 using HttpClient:
 ```C#
-var httpClient = new HttpClient(handler: httpClientHandler, disposeHandler: true);
+var httpClient = new HttpClient(handler: httpClientHandler, disposeHandler: true)
+{
+    // if you want to use httpClient, you should set this
+    BaseAddress = new Uri("https://i.instagram.com/api/v1/")
+};
 var InstaApi = InstaApiBuilder.CreateBuilder()
                 //// Setting up Instagram credentials
                 //.SetUser(userSession)
                 .UseHttpClient(httpClient)
+                // if you want to use HttpClient, you have to set this too 
+                .UseHttpClientHandler(httpClientHandler)
                 .Build();
 ```
