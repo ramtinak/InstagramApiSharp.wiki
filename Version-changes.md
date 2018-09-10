@@ -1,3 +1,8 @@
+v1.0.6.0
+- [Add] Instagram TV support in IInstaApi.TVProcessor
+- [Update] Add Timeout and NeedsChallenge to ResultInfo (thx to [@Lorymi](https://github.com/Lorymi) )
+- [Add] like direct message in thread
+
 v1.0.5.6
 - [Update] UploadPhotoAsync to newer api
 - [Add] Set location while uploading photo/video/album in MediaProcessor
