@@ -1,3 +1,12 @@
+v1.1.0.1
+- [Change] SendDirectMessageAsync to SendDirectTextAsync
+- [Fix] SendDirectTextAsync issue
+- [Add] DeleteMultipleCommentsAsync to CommentProcessor
+- [Add] Like/Unlike comment to CommentProcessor
+- [Update] GetMediaCommentsAsync in CommentProcessor
+- [Add] Pagination support to GetMediaRepliesCommentsAsync
+- [Wiki Update] for [Direct messaging page](https://github.com/ramtinak/InstagramApiSharp/wiki/Direct-messaging) 
+
 1.1.0.0
 - [Add] UploadVideoAsync to TVProcessor
 - [Change] User agent to v61.0.0.19.86 for supporting new apis
