@@ -1,9 +1,3 @@
-You can get inbox, get ranked recipients, send message and...
-[Direct messaging example class](https://github.com/ramtinak/InstagramApiSharp/blob/master/samples/Examples/Samples/Messaging.cs)
-
-
-----
-
 ### How can I get inbox?
 ```C#
 var inbox = await InstaApi.MessagingProcessor.GetDirectInboxAsync();
@@ -79,33 +73,91 @@ var recipients = string.Join(",", userList);
 var directText = await InstaApi.MessagingProcessor.SendDirectTextAsync(recipients, null, "Hello Ramtin,\r\nHow are you today?");
 ```
 
-### How can I send direct photo
+### How can I send photo as direct message?
 ```C#
 var image = new InstaImage
 {
     // some photo path
-    Uri = "C:\\Photos\\image1.jpg"
+    Uri = "C:\\Files\\image1.jpg"
 };
 
 var directPhoto = await InstaApi.MessagingProcessor.SendDirectPhotoAsync(image, requestedThreadId);
 ```
-Note: only JPEG or JPG file will accept by instagram
+Note: only JPEG or JPG file will accept by instagram.
 
-### How can I send direct disappearing photo?
+### How can I send photo to multiple user ids as direct message?
 ```C#
-var image = new InstaImage
-{
-    // some photo path
-    Uri = "C:\\Photos\\image1.jpg"
-};
+var directPhoto = await InstaApi.MessagingProcessor
+    .SendDirectPhotoToRecipientsAsync(image, "userId1", "userId2", "userId3", "....");
+```
 
+### How can I send disappearing photo as direct message?
+```C#
 var directPhoto = await InstaApi.MessagingProcessor
     .SendDirectDisappearingPhotoAsync(image, InstaViewMode.Replayable, requestedThreadId);
 ````
 
 ### How can I send direct video?
 ```C#
+var video = new InstaVideo
+{
+    // some video path
+    Uri = "C:\\Files\\video1.mp4"
+};
 
+var videoToUpload = new InstaVideoUpload
+{
+    Video = video
+};
+
+var directVideo = await InstaApi.MessagingProcessor
+    .SendDirectVideoAsync(videoToUpload, requestedThreadId);
+```
+Note: only MP4 or MOV file will accept by instagram.
+
+### How can I send direct video to multiple user ids?
+```C#
+var directVideo = await InstaApi.MessagingProcessor
+    .SendDirectVideoToRecipientsAsync(videoToUpload, "userId1", "userId2", "userId3", "....");
 ```
 
+### How can I send disappearing video as direct message?
+```C#
+var directVideo = await InstaApi.MessagingProcessor
+    .SendDirectDisappearingVideoAsync(videoToUpload, InstaViewMode.Replayable, requestedThreadId);
+```
+
+### How can I send link as direct message?
+```C#
+var link = "https://github.com/ramtinak/InstagramApiSharp";
+var text = $"Hi, check this awesome instagram library for .net:\r\n{link}\r\nDon't forget to report issues!";
+
+var directLink = await InstaApi.MessagingProcessor.SendDirectLinkAsync(text, link, requestedThreadId);
+```
+
+### How can I send location as direct message?
+```C#
+// location information for Iran/Fars/Kazerun
+double latitude = 29.61949;
+double longitude = 51.65415;
+var cityName = "Kazerun";
+var locations = await InstaApi.LocationProcessor.SearchLocationAsync(latitude, longitude, cityName);
+
+var cityLocation = locations.Value.FirstOrDefault();
+var cityExternalId = cityLocation.ExternalId;
+
+var directLocation = await InstaApi.MessagingProcessor.SendDirectLocationAsync(cityExternalId, requestedThreadId);
+```
+
+### How can I send profile as direct message?
+```C#
+var user = await InstaApi.UserProcessor.GetUserAsync("rmt4006");
+var userId = user.Value.Pk;
+
+var directProfile = await InstaApi.MessagingProcessor.SendDirectProfileAsync(userId, requestedThreadId);
+```
+
+
+
+You can check this quick sample: [Direct messaging example class](https://github.com/ramtinak/InstagramApiSharp/blob/master/samples/Examples/Samples/Messaging.cs)
 
