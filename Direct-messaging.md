@@ -7,15 +7,18 @@ var inbox = await InstaApi.MessagingProcessor.GetDirectInboxAsync();
 ```C#
 var firstThread = inbox.Value.Inbox.Threads.FirstOrDefault();
 var requestedThreadId = firstThread.ThreadId;
-var threads = await InstaApi.MessagingProcessor.GetDirectInboxThreadAsync(requestedThreadId);
+var threads = await InstaApi.MessagingProcessor
+    .GetDirectInboxThreadAsync(requestedThreadId);
 ```
 
 ### How can I get a thread by username?
 ```C#
 var desireUsername = "rmt4006";
-var desireThread = inbox.Value.Inbox.Threads.Find(u => u.Users.FirstOrDefault().UserName.ToLower() == desireUsername);
+var desireThread = inbox.Value.Inbox.Threads
+    .Find(u => u.Users.FirstOrDefault().UserName.ToLower() == desireUsername);
 var requestedThreadId = desireThread.ThreadId;
-var threads = await InstaApi.MessagingProcessor.GetDirectInboxThreadAsync(requestedThreadId);
+var threads = await InstaApi.MessagingProcessor
+    .GetDirectInboxThreadAsync(requestedThreadId);
 ```
 
 ### How can I get ranked recipients?
@@ -25,12 +28,14 @@ var rankedRecipients = await InstaApi.MessagingProcessor.GetRankedRecipientsAsyn
 
 ### How can I get recent recipients?
 ```C#
-var recentRecipients = await InstaApi.MessagingProcessor.GetRecentRecipientsAsync();
+var recentRecipients = await InstaApi.MessagingProcessor
+    .GetRecentRecipientsAsync();
 ```
 
 ### How can I get pending direct(requests)? 
 ```C#
-var pendingDirect = await InstaApi.MessagingProcessor.GetPendingDirectAsync();
+var pendingDirect = await InstaApi.MessagingProcessor
+    .GetPendingDirectAsync();
 ```
 
 ### How can I send text by thread id?
@@ -39,7 +44,8 @@ var inbox = await InstaApi.MessagingProcessor.GetDirectInboxAsync();
 var firstThread = inbox.Value.Inbox.Threads.FirstOrDefault();
 var requestedThreadId = firstThread.ThreadId;
 
-var directText = await InstaApi.MessagingProcessor.SendDirectTextAsync(null, requestedThreadId, "Hello Ramtin,\r\nHow are you today?");
+var directText = await InstaApi.MessagingProcessor
+    .SendDirectTextAsync(null, requestedThreadId, "Hello Ramtin,\r\nHow are you today?");
 ```
 
 ### How can I send text by username?
@@ -47,7 +53,8 @@ var directText = await InstaApi.MessagingProcessor.SendDirectTextAsync(null, req
 var desireUsername = "rmt4006";
 var user = await InstaApi.UserProcessor.GetUserAsync(desireUsername);
 var userId = user.Value.Pk.ToString();
-var directText = await InstaApi.MessagingProcessor.SendDirectTextAsync(userId, null, "Hello Ramtin,\r\nHow are you today?");
+var directText = await InstaApi.MessagingProcessor
+    .SendDirectTextAsync(userId, null, "Hello Ramtin,\r\nHow are you today?");
 ```
 
 ### How can I send text to multiple username?
@@ -70,7 +77,8 @@ var recipients = string.Join(",", userList);
 // it should be something like this:  userId1,userId2,userId3,userId3,....
 // for current sample: 5318277344,719072853
 
-var directText = await InstaApi.MessagingProcessor.SendDirectTextAsync(recipients, null, "Hello Ramtin,\r\nHow are you today?");
+var directText = await InstaApi.MessagingProcessor
+    .SendDirectTextAsync(recipients, null, "Hello Ramtin,\r\nHow are you today?");
 ```
 
 ### How can I send photo as direct message?
@@ -81,7 +89,8 @@ var image = new InstaImage
     Uri = "C:\\Files\\image1.jpg"
 };
 
-var directPhoto = await InstaApi.MessagingProcessor.SendDirectPhotoAsync(image, requestedThreadId);
+var directPhoto = await InstaApi.MessagingProcessor
+    .SendDirectPhotoAsync(image, requestedThreadId);
 ```
 Note: only JPEG or JPG file will accept by instagram.
 
@@ -132,7 +141,8 @@ var directVideo = await InstaApi.MessagingProcessor
 var link = "https://github.com/ramtinak/InstagramApiSharp";
 var text = $"Hi, check this awesome instagram library for .net:\r\n{link}\r\nDon't forget to report issues!";
 
-var directLink = await InstaApi.MessagingProcessor.SendDirectLinkAsync(text, link, requestedThreadId);
+var directLink = await InstaApi.MessagingProcessor
+    .SendDirectLinkAsync(text, link, requestedThreadId);
 ```
 
 ### How can I send location as direct message?
@@ -141,12 +151,14 @@ var directLink = await InstaApi.MessagingProcessor.SendDirectLinkAsync(text, lin
 double latitude = 29.61949;
 double longitude = 51.65415;
 var cityName = "Kazerun";
-var locations = await InstaApi.LocationProcessor.SearchLocationAsync(latitude, longitude, cityName);
+var locations = await InstaApi.LocationProcessor
+    .SearchLocationAsync(latitude, longitude, cityName);
 
 var cityLocation = locations.Value.FirstOrDefault();
 var cityExternalId = cityLocation.ExternalId;
 
-var directLocation = await InstaApi.MessagingProcessor.SendDirectLocationAsync(cityExternalId, requestedThreadId);
+var directLocation = await InstaApi.MessagingProcessor
+    .SendDirectLocationAsync(cityExternalId, requestedThreadId);
 ```
 
 ### How can I send profile as direct message?
@@ -154,7 +166,8 @@ var directLocation = await InstaApi.MessagingProcessor.SendDirectLocationAsync(c
 var user = await InstaApi.UserProcessor.GetUserAsync("rmt4006");
 var userId = user.Value.Pk;
 
-var directProfile = await InstaApi.MessagingProcessor.SendDirectProfileAsync(userId, requestedThreadId);
+var directProfile = await InstaApi
+    .MessagingProcessor.SendDirectProfileAsync(userId, requestedThreadId);
 ```
 
 
