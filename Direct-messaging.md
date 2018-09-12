@@ -4,19 +4,19 @@ You can get inbox, get ranked recipients, send message and...
 
 ----
 
-How can I get inbox?
+### How can I get inbox?
 ```C#
 var inbox = await InstaApi.MessagingProcessor.GetDirectInboxAsync();
 ```
 
-How can I get a thread?
+### How can I get a thread?
 ```C#
 var firstThread = inbox.Value.Inbox.Threads.FirstOrDefault();
 var requestedThreadId = firstThread.ThreadId;
 var threads = await InstaApi.MessagingProcessor.GetDirectInboxThreadAsync(requestedThreadId);
 ```
 
-How can I get a thread by username?
+### How can I get a thread by username?
 ```C#
 var desireUsername = "rmt4006";
 var desireThread = inbox.Value.Inbox.Threads.Find(u => u.Users.FirstOrDefault().UserName.ToLower() == desireUsername);
@@ -24,22 +24,22 @@ var requestedThreadId = desireThread.ThreadId;
 var threads = await InstaApi.MessagingProcessor.GetDirectInboxThreadAsync(requestedThreadId);
 ```
 
-How can I get ranked recipients?
+### How can I get ranked recipients?
 ```C#
 var rankedRecipients = await InstaApi.MessagingProcessor.GetRankedRecipientsAsync();
 ```
 
-How can I get recent recipients?
+### How can I get recent recipients?
 ```C#
 var recentRecipients = await InstaApi.MessagingProcessor.GetRecentRecipientsAsync();
 ```
 
-How can I get pending direct(requests)? 
+### How can I get pending direct(requests)? 
 ```C#
 var pendingDirect = await InstaApi.MessagingProcessor.GetPendingDirectAsync();
 ```
 
-How can I send text by thread id?
+### How can I send text by thread id?
 ```C#
 var inbox = await InstaApi.MessagingProcessor.GetDirectInboxAsync();
 var firstThread = inbox.Value.Inbox.Threads.FirstOrDefault();
@@ -48,7 +48,7 @@ var requestedThreadId = firstThread.ThreadId;
 var directText = await InstaApi.MessagingProcessor.SendDirectTextAsync(null, requestedThreadId, "Hello Ramtin,\r\nHow are you today?");
 ```
 
-How can I send text by username?
+### How can I send text by username?
 ```C#
 var desireUsername = "rmt4006";
 var user = await InstaApi.UserProcessor.GetUserAsync(desireUsername);
@@ -56,7 +56,7 @@ var userId = user.Value.Pk.ToString();
 var directText = await InstaApi.MessagingProcessor.SendDirectTextAsync(userId, null, "Hello Ramtin,\r\nHow are you today?");
 ```
 
-How can I send text to multiple username?
+### How can I send text to multiple username?
 ```C#
 var userList = new List<string>();
             
@@ -79,8 +79,33 @@ var recipients = string.Join(",", userList);
 var directText = await InstaApi.MessagingProcessor.SendDirectTextAsync(recipients, null, "Hello Ramtin,\r\nHow are you today?");
 ```
 
+### How can I send direct photo
+```C#
+var image = new InstaImage
+{
+    // some photo path
+    Uri = "C:\\Photos\\image1.jpg"
+};
 
+var directPhoto = await InstaApi.MessagingProcessor.SendDirectPhotoAsync(image, requestedThreadId);
+```
+Note: only JPEG or JPG file will accept by instagram
 
+### How can I send direct disappearing photo?
+```C#
+var image = new InstaImage
+{
+    // some photo path
+    Uri = "C:\\Photos\\image1.jpg"
+};
 
+var directPhoto = await InstaApi.MessagingProcessor
+    .SendDirectDisappearingPhotoAsync(image, InstaViewMode.Replayable, requestedThreadId);
+````
+
+### How can I send direct video?
+```C#
+
+```
 
 
