@@ -106,7 +106,7 @@ var directPhoto = await InstaApi.MessagingProcessor
     .SendDirectDisappearingPhotoAsync(image, InstaViewMode.Replayable, requestedThreadId);
 ````
 
-### How can I send direct video?
+### How can I send video as direct message?
 ```C#
 var video = new InstaVideo
 {
@@ -124,7 +124,7 @@ var directVideo = await InstaApi.MessagingProcessor
 ```
 Note: only MP4 or MOV file will accept by instagram.
 
-### How can I send direct video to multiple user ids?
+### How can I send video to multiple user ids as direct message?
 ```C#
 var directVideo = await InstaApi.MessagingProcessor
     .SendDirectVideoToRecipientsAsync(videoToUpload, "userId1", "userId2", "userId3", "....");
