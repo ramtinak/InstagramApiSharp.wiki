@@ -71,7 +71,7 @@ var user2 = await InstaApi.UserProcessor.GetUserAsync("alingame");
 // add user id(pk) 2 to userList
 userList.Add(user2.Value.Pk.ToString());
 
-
+// user ids must be splitted with comma character ,
 var recipients = string.Join(",", userList);
 // it should be something like this:  userId1,userId2,userId3,userId3,....
 // for current sample: 5318277344,719072853
