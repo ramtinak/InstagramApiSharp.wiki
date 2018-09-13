@@ -1,3 +1,8 @@
+v1.1.0.2
+- [Add] ShareMediaToThreadAsync to MessagingProcessor
+- [Add] GetFullUserInfoAsync to UserProcessor
+- [Cleanup] some classes
+
 v1.1.0.1
 - [Change] SendDirectMessageAsync to SendDirectTextAsync
 - [Fix] SendDirectTextAsync issue
