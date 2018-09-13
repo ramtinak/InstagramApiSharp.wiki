@@ -1,3 +1,6 @@
+v1.1.0.3
+- [Bugfix] for random android version (thx to [@Aspmaker](https://github.com/aspmaker) )
+
 v1.1.0.2
 - [Add] ShareMediaToThreadAsync to MessagingProcessor
 - [Add] GetFullUserInfoAsync to UserProcessor
