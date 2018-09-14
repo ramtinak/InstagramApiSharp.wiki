@@ -1,4 +1,5 @@
-v1.1.0.3
+v1.1.0.5
+- [Add] Progress changed action to every uploading functions(media, story, direct)
 - [Bugfix] for random android version (thx to [@Aspmaker](https://github.com/aspmaker) )
 
 v1.1.0.2
