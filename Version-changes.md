@@ -1,3 +1,12 @@
+v1.1.0.8
+- [Add] CheckUsernameAsync to IInstaApi
+- [Add] GetRequestForDownloadAccountDataAsync to AccountProcessor
+- [Add] Progress changed action to change profile picture
+- [Bugfix] for GetFullUserInfoAsync (thx to rohollah for report)
+- [Bugfix] for random android version (thx to @Aspmaker )
+- [Cleanup] some functions
+- [Add] InactiveUser to InstaLoginResult
+
 v1.1.0.7
 - [Bugfix] for ShareMediaToThreadAsync (thx to [@huseyinkarael](https://github.com/huseyinkarael) for report)
 - [Bugfix] for image/video uploader (thx to [@alexrepetskyi](https://github.com/alexrepetskyi) for report)
