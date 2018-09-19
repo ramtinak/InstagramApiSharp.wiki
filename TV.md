@@ -29,6 +29,10 @@ var channelByUserId = await InstaApi.TVProcessor
      .GetChannelByIdAsync(user.Value.Pk, PaginationParameters.MaxPagesToLoad(1));
 ```
 
+### How can I get suggested searches?
+```C#
+var suggestedSearches = await InstaApi.TVProcessor.GetSuggestedSearchesAsync();
+````
 
 
 
