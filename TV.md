@@ -34,5 +34,10 @@ var channelByUserId = await InstaApi.TVProcessor
 var suggestedSearches = await InstaApi.TVProcessor.GetSuggestedSearchesAsync();
 ````
 
+### How can I search in instagram tv?
+You can search username or channel name with this function
+```C#
+var search = await InstaApi.TVProcessor.SearchAsync("channel name or username");
+```
 
 
