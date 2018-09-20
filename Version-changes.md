@@ -1,3 +1,9 @@
+v1.1.0.9
+- [Rename]  SuggestedSearchesAsync to GetSuggestedSearchesAsync in TVProcessor
+- [Bugfix]  for GetFullUserInfoAsync
+- [Update]  [Direct messaging wiki](https://github.com/ramtinak/InstagramApiSharp/wiki/Direct-messaging)
+- [Add]  [TV wiki](https://github.com/ramtinak/InstagramApiSharp/wiki/TV)
+
 v1.1.0.8
 - [Add] CheckUsernameAsync to IInstaApi
 - [Add] GetRequestForDownloadAccountDataAsync to AccountProcessor
