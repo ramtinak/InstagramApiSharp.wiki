@@ -52,6 +52,66 @@ var recentActivity = await InstaApi.UserProcessor
     .GetRecentActivityFeedAsync(PaginationParameters.MaxPagesToLoad(1));
 ```
 
+### How can I get friendship status for a user id(pk)?
+```C#
+var friendshipStatus = await InstaApi.UserProcessor.GetFriendshipStatusAsync(1647718432);
+```
 
+### How can I get someone's media feeds?
+```C#
+var userMedias = await InstaApi.UserProcessor
+    .GetUserMediaAsync("username", PaginationParameters.MaxPagesToLoad(1));
+```
 
+### How can I get full user information?
+This will returns you: user info, feeds, stories, broadcasts
+```C#
+var fullUserInfo = await InstaApi.UserProcessor.GetFullUserInfoAsync(1647718432);
+```
 
+### How can I get pending friendship list?
+```C#
+var pendingFriendRequests = await InstaApi.UserProcessor.GetPendingFriendRequestsAsync();
+```
+
+### How can I approve a friendship request?
+```C#
+var acceptFriendship = await InstaApi.UserProcessor.AcceptFriendshipRequestAsync(1647718432);
+```
+
+### How can I deny a friendship request?
+```C#
+var ignoreFriendship = await InstaApi.UserProcessor.IgnoreFriendshipRequestAsync(1647718432);
+```
+
+### How can I follow a user?
+```C#
+var followUser = await InstaApi.UserProcessor.FollowUserAsync(1647718432);
+```
+
+### How can I unfollow a user?
+```C#
+var unfollowUser = await InstaApi.UserProcessor.UnFollowUserAsync(1647718432);
+```
+
+### How can I block a user?
+```C#
+var blockUser = await InstaApi.UserProcessor.BlockUserAsync(1647718432);
+```
+
+### How can I unblock a user?
+```C#
+var unblockUser = await InstaApi.UserProcessor.UnBlockUserAsync(1647718432);
+```
+
+### How can I get user tags by username?
+```C#
+var userTags = await InstaApi.UserProcessor
+    .GetUserTagsAsync("username", PaginationParameters.MaxPagesToLoad(1));
+```
+
+### How can I get user tags by user id (pk)?
+```C#
+var userTags = await InstaApi.UserProcessor
+    .GetUserTagsAsync(1647718432, PaginationParameters.MaxPagesToLoad(1));
+```
