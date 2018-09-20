@@ -83,5 +83,6 @@ var videoUpload = new InstaVideoUpload
     VideoThumbnail = videoThumbnail
 };
             
-var uploadResult = await InstaApi.TVProcessor.UploadVideoAsync(videoUpload, "video title - important", "caption - optional");
+var uploadResult = await InstaApi
+     .TVProcessor.UploadVideoAsync(videoUpload, "video title - important", "caption - optional");
 ```
