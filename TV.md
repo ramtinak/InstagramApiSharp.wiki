@@ -40,4 +40,48 @@ You can search username or channel name with this function
 var search = await InstaApi.TVProcessor.SearchAsync("channel name or username");
 ```
 
+### How can I upload a video to my Instagram TV channel?
+You can upload an video to your TV Channel easily but there are some notes you have to do first.
+1. Aspect ratio of your video must be something between 0.5 - 1.0 . unless you will receive an aspect ratio error.
+2. Aspect ratio of your video thumbnail must be something between 0.5 - 1.0 . unless you will receive an aspect ratio error.
+3. Instagram app will change resolution to one this, so it's recommended to resize your video:
+```
+width X height
+480x852
+640x1072
+720x1208
+750x1258
+1080x1680
+1080x1812
+````
+Use FFmpeg to resize your video, it's an cross platform multimedia library.
 
+Note 1: I created an tiny wrapper of FFmpeg for .NET called [FFmepgFa](https://github.com/ramtinak/FFmpegFa), you can use it to resize or create thumbnail from videos.
+
+Note 2: to calculate aspect ratio, you should divide width and height: width / height = aspect ratio
+
+4. Video length must be between 15 seconds and 10 minutes.
+
+```C#
+// ONLY MP4 or MOV FILE
+var video = new InstaVideo
+{
+    Uri = @"Video path"
+    // or
+    // VideoBytes = Video bytes
+};
+// ONLY JPEG FILE
+var videoThumbnail = new InstaImage
+{
+    Uri = @"Thumbanil path"
+    // or 
+    // ImageBytes = Image bytes
+};
+var videoUpload = new InstaVideoUpload
+{
+    Video = video,
+    VideoThumbnail = videoThumbnail
+};
+            
+var uploadResult = await InstaApi.TVProcessor.UploadVideoAsync(videoUpload, "video title - important", "caption - optional");
+```
