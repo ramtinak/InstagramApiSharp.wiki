@@ -170,7 +170,27 @@ var directProfile = await InstaApi
     .MessagingProcessor.SendDirectProfileAsync(userId, requestedThreadId);
 ```
 
+### Other notes
+#### For a single item of a thread:
+A message can have different types, [InstagramApiSharp](https://github.com/ramtinak/InstagramApiSharp/) supports 13 different type.
 
+note: first item(message) of a thread:
+```C#
+var firstItem = firstThread.Items.FirstOrDefault();
+```
+1. if `firstItem.ItemType` was `Text` then you should get `firstItem.Text` property.
+2. if `firstItem.ItemType` was `Like` then you should get `firstItem.Text` property.
+3. if `firstItem.ItemType` was `MediaShare` then you should get `firstItem.MediaShare` property.
+4. if `firstItem.ItemType` was `Link` then you should get `firstItem.LinkMedia` property.
+5. if `firstItem.ItemType` was `Media` then you should get `firstItem.Media` property.
+6. if `firstItem.ItemType` was `StoryShare` then you should get `firstItem.StoryShare` property.
+7. if `firstItem.ItemType` was `RavenMedia` then you should get `firstItem.RavenMedia` property.
+8. if `firstItem.ItemType` was `ActionLog` then you should get `firstItem.ActionLog` property.
+9. if `firstItem.ItemType` was `Profile` then you should get `firstItem.ProfileMedia` property.
+10. if `firstItem.ItemType` was `Placeholder` then you should get `firstItem.Placeholder` property.
+11. if `firstItem.ItemType` was `Location` then you should get `firstItem.LocationMedia` property.
+12. if `firstItem.ItemType` was `FelixShare` then you should get `firstItem.FelixShareMedia` property. (this is for instagram tv shared video)
+13. `InstaDirectThreadItemType.ReelShare` not implemented yet. 
 
 You can check this quick sample: [Direct messaging example class](https://github.com/ramtinak/InstagramApiSharp/blob/master/samples/Examples/Samples/Messaging.cs)
 
