@@ -21,7 +21,14 @@ Yes, you can check [TwoFactorSample](https://github.com/ramtinak/InstagramApiSha
 ### Is there any Universal Windows Platform(UWP) sample for save/load session?
 Yes, you can check [UwpExample](https://github.com/ramtinak/InstagramApiSharp/tree/master/samples/UwpExample).
 
+### Is it possible to upload video, photo or album to instagram?
+Yes, you can check [upload video](https://github.com/ramtinak/InstagramApiSharp/wiki/Upload-video), [upload photo](https://github.com/ramtinak/InstagramApiSharp/wiki/Upload-photo), [upload album](https://github.com/ramtinak/InstagramApiSharp/wiki/Upload-album).
 
+### Is it possible to create an tiny app for direct messaging?
+Yes, there are many functions we added to MessagingProcessor. Check [Direct messaging page](https://github.com/ramtinak/InstagramApiSharp/wiki/Direct-messaging).
+
+### Is [InstagramApiSharp](https://github.com/ramtinak/InstagramApiSharp/) supports TV?
+Yes, you can check [TV page](https://github.com/ramtinak/InstagramApiSharp/wiki/TV).
 
 ## Errors
 
