@@ -30,6 +30,14 @@ Yes, there are many functions we added to MessagingProcessor. Check [Direct mess
 ### Is [InstagramApiSharp](https://github.com/ramtinak/InstagramApiSharp/) supports TV?
 Yes, you can check [TV page](https://github.com/ramtinak/InstagramApiSharp/wiki/TV).
 
+
+### Is it possible to get more than 1000 media liker?
+No, Instagram doesn't support pagination for media liker endpoint.
+
+### Is it possible to use Push notifications?
+No, I don't want to add this option by myself. if anyones done it and send a PR, it will be merged.
+
+
 ## Errors
 
 ### What is challenge required? or `checkpoint_challenge_required`
