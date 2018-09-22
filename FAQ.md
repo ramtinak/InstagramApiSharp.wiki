@@ -1,3 +1,12 @@
+### How many platform [InstagramApiSharp](https://github.com/ramtinak/InstagramApiSharp/) supports?
+We supports:
+* .net framework v4.5.2 and newer
+* .net standard v2.0 and newer
+* .net core (uwp) build 14393 and newer
+
+So you can use our library in WPF, Winform, UWP, ASP.NET Mvc and ASP.NET Core , Xamarin.
+
+ 
 ### What is challenge required? or `checkpoint_challenge_required`
 Challenge require error when appears that you are try to login multiple times with different devices.
 Sometimes instagram will block suspicious IP address, and then we need to pass challenge require.
