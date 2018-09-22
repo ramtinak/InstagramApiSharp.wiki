@@ -6,7 +6,25 @@ We supports:
 
 So you can use our library in WPF, Winform, UWP, ASP.NET Mvc and ASP.NET Core , Xamarin.
 
- 
+### Is it possible to create new account with [InstagramApiSharp](https://github.com/ramtinak/InstagramApiSharp/) ?
+Yes, you can create new account with email and phone number with this library.
+Check [Create new account page](https://github.com/ramtinak/InstagramApiSharp/wiki/Create-new-account).
+
+### Is it possible to login with Facebook?
+[InstagramApiSharp](https://github.com/ramtinak/InstagramApiSharp/) is not supports facebook login as a built-in feature, but you can login with facebook via some helps that our library gives you.
+
+There is an [FacebookLoginExample](https://github.com/ramtinak/InstagramApiSharp/tree/master/samples/FacebookLoginExample) that you should check it.
+
+### Is Two factor authentication supports?
+Yes, you can check [TwoFactorSample](https://github.com/ramtinak/InstagramApiSharp/tree/master/samples/TwoFactorSample) for that.
+
+### Is there any Universal Windows Platform(UWP) sample for save/load session?
+Yes, you can check [UwpExample](https://github.com/ramtinak/InstagramApiSharp/tree/master/samples/UwpExample).
+
+
+
+## Errors
+
 ### What is challenge required? or `checkpoint_challenge_required`
 Challenge require error when appears that you are try to login multiple times with different devices.
 Sometimes instagram will block suspicious IP address, and then we need to pass challenge require.
