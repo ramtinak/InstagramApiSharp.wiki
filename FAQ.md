@@ -13,6 +13,6 @@ This error when appears that you are trying to do anything in countries that req
 At the moment, No, it hasn't. 
 I tested every piece of packets that official instagram app is using, but it doesn't work at all.
 
-#### How can I use my saved session when constantly showing me `consent required`?
-You must use a VPN or proxy that isn't GDPR countries. You can check [what country is in GDPR in here]( https://www.hipaajournal.com/what-countries-are-affected-by-the-gdpr/)
+#### How can I use my saved session when constantly showing me `consent required` error?
+You must use a VPN or proxy that isn't in GDPR countries. You can check [what country is in GDPR in here]( https://www.hipaajournal.com/what-countries-are-affected-by-the-gdpr/)
 
