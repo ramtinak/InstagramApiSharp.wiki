@@ -50,6 +50,7 @@ Yes, You can check [ChallengeRequireExample](https://github.com/ramtinak/Instagr
 
 ### What is consent required? or `consent_required`
 This error when appears that you are trying to do anything in countries that requires General Data Protection Regulation (GDPR) law. (will appears in European countries.)
+Sometimes when it happens that you didn't add any valid phone number to your account (only in GDPR countries). and you have to add phone number and validate that.
 
 #### Is [InstagramApiSharp](https://github.com/ramtinak/InstagramApiSharp/) has functions for dealing with consent require?
 At the moment, No, it hasn't. 
@@ -57,4 +58,3 @@ I tested every piece of packets that official instagram app is using, but it doe
 
 #### How can I use my saved session when constantly showing me `consent required` error?
 You must use a VPN or proxy that isn't in GDPR countries. You can check [what country is in GDPR in here]( https://www.hipaajournal.com/what-countries-are-affected-by-the-gdpr/)
-
