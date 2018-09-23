@@ -1,5 +1,5 @@
 ### How many platform [InstagramApiSharp](https://github.com/ramtinak/InstagramApiSharp/) supports?
-We supports:
+We support:
 * .net framework v4.5.2 and newer
 * .net standard v2.0 and newer
 * .net core (uwp) build 14393 and newer
