@@ -1,3 +1,6 @@
+v1.1.1.1
+- [Add] upload story with link address support(story cta) (only works for verified accounts or accounts with more than 10k followers)
+
 v1.1.1.0
 - [Add] auto accept consent require in signup with phone and email
 - [Update] signup with phone and email. (no need to call LoginAsync after account created.)
