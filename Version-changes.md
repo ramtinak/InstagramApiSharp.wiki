@@ -1,3 +1,12 @@
+v1.1.2.0
+- [Bugfix] for #55 and add some properties to InstaFeed
+- [Bugfix] for #53 and add some properties to InstaRecentActivityFeed
+- [Add] Set accept language to InstaApi (thx to [@Lorymi](https://github.com/Lorymi) )
+- [Cleanup] and code refactoring some classes
+- [Add] Report media to MediaProcessor
+- [Add] Report user to UserProcessor
+- [Add] Business support to IInstaApi.BusinessProcessor
+
 v1.1.1.1
 - [Add] upload story with link address support(story cta) (only works for verified accounts or accounts with more than 10k followers)
 
