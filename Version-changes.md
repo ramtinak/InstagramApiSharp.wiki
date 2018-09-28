@@ -1,6 +1,6 @@
 v1.1.2.0
-- [Bugfix] for #55 and add some properties to InstaFeed
-- [Bugfix] for #53 and add some properties to InstaRecentActivityFeed
+- [Bugfix] for [#55](https://github.com/ramtinak/InstagramApiSharp/issues/55) and add some properties to InstaFeed
+- [Bugfix] for [#53](https://github.com/ramtinak/InstagramApiSharp/issues/53) and add some properties to InstaRecentActivityFeed
 - [Add] Set accept language to InstaApi (thx to [@Lorymi](https://github.com/Lorymi) )
 - [Cleanup] and code refactoring some classes
 - [Add] Report media to MediaProcessor
