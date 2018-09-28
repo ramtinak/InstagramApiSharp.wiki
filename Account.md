@@ -18,7 +18,8 @@ string phone = "+989171234567"; // leave null if you don't want to change it
 string biography = "C# Programmer\n\nIRaN/FARS/KaZeRouN"; // leave null if you don't want to change it
 string newUsername = ""; // leave empty if you don't want to change your username
 
-var editProfile = await InstaApi.AccountProcessor.EditProfileAsync(name, biography, url, email, phone, gender, newUsername);
+var editProfile = await InstaApi.AccountProcessor
+                .EditProfileAsync(name, biography, url, email, phone, gender, newUsername);
 ```
 
 ### How can I change my name and my phone number?
@@ -35,6 +36,30 @@ string bio = "C# Programmer\n\nIRaN/FARS/KaZeRouN";
 var setBiography = await InstaApi.AccountProcessor
                 .SetBiographyAsync(bio);
 ```
+
+### How can I change my profile picture?
+```C#
+var picturePath = @"c:\someawesomepicture.jpg";
+var pictureBytes = File.ReadAllBytes(picturePath);
+
+var changeProfilePicture = await InstaApi.AccountProcessor
+                .ChangeProfilePictureAsync(pictureBytes);
+```
+Note: only JPG and JPEG format will accept it in instagram!
+
+### How can I remove my profile picture?
+```C#
+var removeProfilePicture = await InstaApi.AccountProcessor
+                .RemoveProfilePictureAsync()
+```
+
+### How can I get story settings?
+```C#
+var storySettings = await InstaApi.AccountProcessor
+                .GetStorySettingsAsync();
+```
+You can find more functions in:
+https://github.com/ramtinak/InstagramApiSharp/blob/1e4fcac76c3dcf53ac71c14a8a6801f123422421/samples/Examples/Samples/Account.cs#L136-L164
 
 
 [Account example class](https://github.com/ramtinak/InstagramApiSharp/blob/master/samples/Examples/Samples/Account.cs)
