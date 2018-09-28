@@ -59,9 +59,17 @@ var storySettings = await InstaApi.AccountProcessor
                 .GetStorySettingsAsync();
 ```
 You can find more functions in:
-https://github.com/ramtinak/InstagramApiSharp/blob/1e4fcac76c3dcf53ac71c14a8a6801f123422421/samples/Examples/Samples/Account.cs#L136-L164
+[Story settings functions](https://github.com/ramtinak/InstagramApiSharp/blob/1e4fcac76c3dcf53ac71c14a8a6801f123422421/samples/Examples/Samples/Account.cs#L136-L164)
 
+### How can I check username availability?
+```C#
+var user = "rmt4006";
+var checkUsername = await InstaApi.AccountProcessor
+                .CheckUsernameAsync(user);
+```
+
+
+You can find other functions like security settings(enable/disable two factor and get two factor backup codes).
+in this class:
 
 [Account example class](https://github.com/ramtinak/InstagramApiSharp/blob/master/samples/Examples/Samples/Account.cs)
-
-You can set profile, change phone number, change/remove profile picture, story settings, security settings(enable/disable two factor and get two factor backup codes).
