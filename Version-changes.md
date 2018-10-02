@@ -1,3 +1,9 @@
+v1.1.2.1
+- [Update] edit media function (location support)
+- [Bugfix] for caption in upload photo [large photo]
+- [Bugfix] for caption in upload video [large video]
+- [Bugfix] for caption in upload album [large album]
+
 v1.1.2.0
 - [Bugfix] for [#55](https://github.com/ramtinak/InstagramApiSharp/issues/55) and add some properties to InstaFeed
 - [Bugfix] for [#53](https://github.com/ramtinak/InstagramApiSharp/issues/53) and add some properties to InstaRecentActivityFeed
