@@ -1,3 +1,9 @@
+v1.1.2.3
+- [Bugfix] for [#58](https://github.com/ramtinak/InstagramApiSharp/issues/58) (thx to [@mstrifonov](https://github.com/mstrifonov) and [@murdock477](https://github.com/murdock477) for report and tests)
+
+v1.1.2.2
+- [Change] minimun target platform to 10240(uwp)
+
 v1.1.2.1
 - [Update] edit media function (location support)
 - [Bugfix] for caption in upload photo [large photo]
