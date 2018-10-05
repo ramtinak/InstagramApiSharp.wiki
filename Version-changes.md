@@ -1,3 +1,17 @@
+v1.1.2.4
+- [Add] ValidateUrlAsync to BusinessProcessor
+- [Add] GetBusinessPartnersButtonsAsync to BusinessProcessor
+- [Add] AddOrChangeBusinessButtonAsync to BusinessProcessor
+- [Add] RemoveBusinessButtonAsync to BusinessProcessor
+- [Add] GetSuggestedCategoriesAsync to BusinessProcessor
+- [Add] GetCategoriesAsync to BusinessProcessor
+- [Add] GetSubCategoriesAsync to BusinessProcessor
+- [Add] SearchCityLocationAsync to BusinessProcessor
+- [Add] ChangeBusinessCategoryAsync to BusinessProcessor
+- [Add] GetBusinessAccountInformationAsync to BusinessProcessor
+- [Add] RemoveBusinessLocationAsync to BusinessProcessor
+- [Add] UpdateBusinessInfoAsync to BusinessProcessor
+
 v1.1.2.3
 - [Bugfix] for [#58](https://github.com/ramtinak/InstagramApiSharp/issues/58) (thx to [@mstrifonov](https://github.com/mstrifonov) and [@murdock477](https://github.com/murdock477) for report and tests)
 
