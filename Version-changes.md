@@ -1,3 +1,6 @@
+v1.1.2.8
+- [Bugfix] for uploading album (photos)
+
 v1.1.2.7
 - [Support] DebugLogger for uwp
 
