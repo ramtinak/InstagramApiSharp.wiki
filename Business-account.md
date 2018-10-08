@@ -105,7 +105,9 @@ var updateBusinessInfo = await InstaApi.BusinessProcessor
     streetAddress,zipCode, contactMethodType);
 ```
 Note 1: set null for phoneNumber, if don't want to change that!
+
 Note 2: set null for location, if want to change that!
+
 Note 3: set null for contactMethodType, if you don't want to change that.
 
 ### How can I remove my business location?
