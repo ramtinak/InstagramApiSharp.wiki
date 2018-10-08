@@ -44,5 +44,73 @@ var unstarThread = await InstaApi.BusinessProcessor.UnStarDirectThreadAsync("THR
 var partnersButton = await InstaApi.BusinessProcessor.GetBusinessPartnersButtonsAsync();
 ```
 
+### How can I add/change a button to my account?
+```C#
+var desirePartner = partnersButton.Value.Find(p => p.PartnerName == "Yelp");
+var uri = new Uri("https://www.yelp.com/search?find_desc=iran");
+var addOrChangeButton = await InstaApi.BusinessProcessor
+    .AddOrChangeBusinessButtonAsync(desirePartner, uri);
+```
+
+### How can I validate a url for a business partner ?
+```C#
+var validateUrl = await InstaApi.BusinessProcessor.ValidateUrlAsync(desirePartner, uri);
+```
+
+### How can I remove current button?
+```C#
+var removeButton = await InstaApi.BusinessProcessor.RemoveBusinessButtonAsync();
+```
+
+### How can I get suggested categories?
+```C#
+var sugesstedCategories = await InstaApi.BusinessProcessor.GetSuggestedCategoriesAsync();
+```
+
+### How can I get categories?
+```C#
+var categories = await InstaApi.BusinessProcessor.GetCategoriesAsync();
+```
+
+### How can I get sub categories?
+```C#
+var categories = await InstaApi.BusinessProcessor.GetCategoriesAsync();
+var firstCategory = categories.Value.FirstOrDefault();
+var subCategories = await InstaApi.BusinessProcessor
+    .GetSubCategoriesAsync(firstCategory.CategoryId);
+```
+
+### How can I set/change my account category?
+```C#
+var firstSubCategory = subCategories.Value.FirstOrDefault();
+var setOrChangeSubCategory = await InstaApi.BusinessProcessor
+    .ChangeBusinessCategoryAsync(firstSubCategory.CategoryId);
+```
+
+### How can I search a city or town location?
+```C#
+var cityLocation = await InstaApi.BusinessProcessor.SearchCityLocationAsync("Kazerun");
+```
+
+### How can I update my business information?
+```C#
+var myLocation = cityLocation.Value.FirstOrDefault();
+var phoneWithCountryCode = "";
+var contactMethodType = InstagramApiSharp.Enums.InstaBusinessContactType.Call;
+var streetAddress = "";
+var zipCode = "";
+
+var updateBusinessInfo = await InstaApi.BusinessProcessor
+    .UpdateBusinessInfoAsync(phoneWithCountryCode, myLocation,
+    streetAddress,zipCode, contactMethodType);
+```
+Note 1: set null for phoneNumber, if don't want to change that!
+Note 2: set null for location, if want to change that!
+Note 3: set null for contactMethodType, if you don't want to change that.
+
+### How can I remove my business location?
+```C#
+var removeLocation = await InstaApi.BusinessProcessor.RemoveBusinessLocationAsync();
+```
 
 
