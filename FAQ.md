@@ -18,6 +18,42 @@ There is an [FacebookLoginExample](https://github.com/ramtinak/InstagramApiSharp
 ### Is Two factor authentication supports?
 Yes, you can check [TwoFactorSample](https://github.com/ramtinak/InstagramApiSharp/tree/master/samples/TwoFactorSample) for that.
 
+### Is it possible to set delay between requests?
+Yes, there are two ways that you can set delay between requests.
+
+```C#
+var delay = RequestDelay.FromSeconds(2, 5);
+// enable delay between requests:
+delay.Enable();
+// // disable delay between requests:
+// delay.Disable();
+```
+1. Set delay while you building `IInstaApi`:
+```C#
+var InstaApi = InstaApiBuilder.CreateBuilder()
+    .SetUser(UserSessionData.Empty)
+    // set delay
+    .SetRequestDelay(delay)
+    .Build();
+```
+2. Set delay after you created `IInstaApi`:
+```C#
+InstaApi.SetRequestDelay(delay); 
+```
+When you want to change delay time, you can use above function too!
+
+### How can I disable delay between requests?
+You can just use this:
+```C#
+delay.Disable();
+```
+
+or 
+
+```C#
+InstaApi.SetRequestDelay(RequestDelay.Empty());
+```
+
 ### Is there any Universal Windows Platform(UWP) sample for save/load session?
 Yes, you can check [UwpExample](https://github.com/ramtinak/InstagramApiSharp/tree/master/samples/UwpExample).
 
