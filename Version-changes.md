@@ -1,3 +1,6 @@
+v1.1.2.5
+- [Bugfix] for uploading video album (thx to [@rasaradin](https://github.com/rasaradin) for report)
+
 v1.1.2.4
 - [Add] ValidateUrlAsync to BusinessProcessor
 - [Add] GetBusinessPartnersButtonsAsync to BusinessProcessor
