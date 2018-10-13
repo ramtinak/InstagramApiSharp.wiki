@@ -1,3 +1,18 @@
+v1.1.3.0
+- [Add] Suggested users
+- [Add] Follow/Unfollow hashtags
+- [Add] Get stories of an hashtag
+- [Add] Get recent hashtag medias
+- [Add] Get ranked hashtag medias
+- [Add] Sync phone contact
+- [Add] Get direct users presence
+- [Add] Get friendship status for multiple ids
+- [Add] Get suggested hashtags
+- [Add] Get following hashtags information
+- [Add] Get suggestion details
+- [Add] Get highlights archive
+- [Add] Get highlights archive medias
+- [Business wiki added](https://github.com/ramtinak/InstagramApiSharp/wiki/Business-account)
 v1.1.2.8
 - [Bugfix] for uploading album (photos)
 
