@@ -1,3 +1,11 @@
+v1.1.3.1
+- [Add] Get branded content approval to BusinessProcessor
+- [Add] Search branded users to BusinessProcessor
+- [Add] Enable/disable branded approval to BusinessProcessor
+- [Add] Remove/add users to branded whitelist to BusinessProcessor
+- [Add] Add users to group threads
+- [Bugfix] For uploading photo/video/album
+
 v1.1.3.0
 - [Add] Suggested users
 - [Add] Follow/Unfollow hashtags
