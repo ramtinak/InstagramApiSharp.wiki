@@ -1,3 +1,6 @@
+v1.1.3.3
+- [Bugfix] For direct inbox/thread/pending
+
 v1.1.3.2
 - [Add] StoryFeedMedia and ShowOneTapTooltip to InstaStoryItem
 - [Add] Get user from nametag image
