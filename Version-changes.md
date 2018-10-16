@@ -1,3 +1,11 @@
+v1.1.3.2
+- [Add] StoryFeedMedia and ShowOneTapTooltip to InstaStoryItem
+- [Add] Get user from nametag image
+- [Add] Upload nametag image
+- [Add] PaginationParameters to GetDirectInboxAsync
+- [Add] PaginationParameters to GetDirectInboxThreadAsync
+- [Add] PaginationParameters to GetPendingDirectAsync
+
 v1.1.3.1
 - [Add] Get branded content approval to BusinessProcessor
 - [Add] Search branded users to BusinessProcessor
