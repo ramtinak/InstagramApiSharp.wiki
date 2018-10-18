@@ -1,3 +1,6 @@
+v1.1.3.4
+- [Update] Microsoft.NETCore.UniversalWindowsPlatform (uwp)
+
 v1.1.3.3
 - [Bugfix] For direct inbox/thread/pending
 
