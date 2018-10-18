@@ -190,7 +190,7 @@ var firstItem = firstThread.Items.FirstOrDefault();
 10. if `firstItem.ItemType` was `Placeholder` then you should get `firstItem.Placeholder` property.
 11. if `firstItem.ItemType` was `Location` then you should get `firstItem.LocationMedia` property.
 12. if `firstItem.ItemType` was `FelixShare` then you should get `firstItem.FelixShareMedia` property. (this is for instagram tv shared video)
-13. `InstaDirectThreadItemType.ReelShare` not implemented yet. 
+13. `InstaDirectThreadItemType.ReelShare` then you should get `firstItem.ReelShareMedia` property. 
 
 You can check this quick sample: [Direct messaging example class](https://github.com/ramtinak/InstagramApiSharp/blob/master/samples/Examples/Samples/Messaging.cs)
 
