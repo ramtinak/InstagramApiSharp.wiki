@@ -4,7 +4,7 @@ v1.1.3.5
 - [Add] Translate biography
 - [Add] Translate comments/captions
 - [Add] Search places (in facebook)
-- [Bugfix] For SetApiVersion
+- [Bugfix] For SetApiVersion  
 
 v1.1.3.4
 - [Update] Microsoft.NETCore.UniversalWindowsPlatform (uwp)
