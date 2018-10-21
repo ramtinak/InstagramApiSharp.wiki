@@ -1,3 +1,12 @@
+v1.1.3.5
+- [Add] Support reel share in direct threads
+- [Add] Remove follower
+- [Add] Translate biography
+- [Add] Translate comments/captions
+- [Add] Search places (in facebook)
+- [Bugfix] For SetApiVersion
+- [Add] Api version 64
+
 v1.1.3.4
 - [Update] Microsoft.NETCore.UniversalWindowsPlatform (uwp)
 
