@@ -1,3 +1,12 @@
+v1.1.3.6
+- [Bugfix] For GetExploreFeedAsync pagination
+- [Bugfix] For direct reel share
+- [Bugfix] For GetMediaCommentLikersAsync
+- [Update] InstaComment
+- [Update] ShareMediaToThreadAsync
+- [Add] GetRankedRecipientsByUsernameAsync to MessagingProcessor
+- [Add] ShareMediaToUser to MessagingProcessor
+
 v1.1.3.5
 - [Add] Support reel share in direct threads
 - [Add] Remove follower
