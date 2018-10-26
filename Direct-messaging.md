@@ -1,6 +1,7 @@
 ### How can I get inbox?
 ```C#
-var inbox = await InstaApi.MessagingProcessor.GetDirectInboxAsync(PaginationParameters.MaxPagesToLoad(1));
+var inbox = await InstaApi.MessagingProcessor
+    .GetDirectInboxAsync(PaginationParameters.MaxPagesToLoad(1));
 ```
 
 ### How can I get a thread?
