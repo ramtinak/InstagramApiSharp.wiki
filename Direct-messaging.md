@@ -1,6 +1,6 @@
 ### How can I get inbox?
 ```C#
-var inbox = await InstaApi.MessagingProcessor.GetDirectInboxAsync();
+var inbox = await InstaApi.MessagingProcessor.GetDirectInboxAsync(PaginationParameters.MaxPagesToLoad(1));
 ```
 
 ### How can I get a thread?
@@ -8,7 +8,7 @@ var inbox = await InstaApi.MessagingProcessor.GetDirectInboxAsync();
 var firstThread = inbox.Value.Inbox.Threads.FirstOrDefault();
 var requestedThreadId = firstThread.ThreadId;
 var threads = await InstaApi.MessagingProcessor
-    .GetDirectInboxThreadAsync(requestedThreadId);
+    .GetDirectInboxThreadAsync(requestedThreadId, PaginationParameters.MaxPagesToLoad(1));
 ```
 
 ### How can I get a thread by username?
