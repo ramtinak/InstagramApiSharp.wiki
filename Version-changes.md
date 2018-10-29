@@ -1,3 +1,10 @@
+v1.1.3.7
+- [Update] SearchUserByLocationAsync
+- [Bugfix] for GetStoryFeedAsync (thx to [@iancona](https://github.com/iancona) for report)
+- [Update] LoginAsync
+- [Add] ActionBlocked to ResponseType
+- Some minor improvements
+
 v1.1.3.6
 - [Bugfix] For GetExploreFeedAsync pagination
 - [Bugfix] For direct reel share
