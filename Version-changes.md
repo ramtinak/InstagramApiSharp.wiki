@@ -1,3 +1,9 @@
+v1.1.3.8
+- [Bugfix] For checkpoint issue thx to [@hermaphros](https://github.com/hermaphros) for solution
+- [Bugfix] For GetFullUserInfoAsync
+- [Add] FriendshipStatus to InstaUserInfo
+- [Add] ProfileContextIds to InstaUserInfo
+
 v1.1.3.7
 - [Update] SearchUserByLocationAsync
 - [Bugfix] for GetStoryFeedAsync (thx to [@iancona](https://github.com/iancona) for report)
