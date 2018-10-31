@@ -76,6 +76,13 @@ No, I don't want to add this option by myself. if anyones done it and send a PR,
 
 ## Errors
 
+### What is checkpoint required? or `checkpoint_logged_out`
+This issue is related to login, if you across this error, you need to re-login your account by calling `LoginAsync` and save your sate(session).
+
+I've an bugfix for this https://github.com/ramtinak/InstagramApiSharp/commit/c44e2b3ed76fe209a83d88183f8d9de329aa2399 while you are calling `LoginAsync`, so you won't be across to this error, while you calling `LoginAsync` function
+
+
+
 ### What is challenge required? or `checkpoint_challenge_required`
 Challenge require error when appears that you are try to login multiple times with different devices.
 Sometimes instagram will block suspicious IP address, and then we need to pass challenge require.
