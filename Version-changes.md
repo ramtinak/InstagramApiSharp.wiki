@@ -1,8 +1,8 @@
 v1.1.4.2
 - [Bugfix] Unique guid for devices (now instagram won't suspicious, relogin required)
 
-v1.1.4.1
--[Minor bugfix] for GetUserAsync in UserProcessor
+v1.1.4.1 
+- [Minor bugfix] for GetUserAsync in UserProcessor
 
 v1.1.4.0
 - [Bugfix] for RavenReplayChainCount in direct thread item
