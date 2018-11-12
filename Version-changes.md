@@ -1,3 +1,9 @@
+v1.1.4.3
+- [Update] PaginationParameters, change NextId to NextMaxId
+- [Add] NextMinId to PaginationParameters (for comments)
+- [Bugfix] for GetMediaCommentsAsync
+- [Bugfix] for GetMediaRepliesCommentsAsync
+
 v1.1.4.2
 - [Bugfix] Unique guid for devices (now instagram won't suspicious, relogin required)
 
