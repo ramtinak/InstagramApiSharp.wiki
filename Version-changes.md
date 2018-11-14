@@ -1,3 +1,6 @@
+v1.1.4.4
+- [Bugfix] for phone number/email login (now you can login with phone/email to as well)
+
 v1.1.4.3
 - [Update] PaginationParameters, change NextId to NextMaxId
 - [Add] NextMinId to PaginationParameters (for comments)
