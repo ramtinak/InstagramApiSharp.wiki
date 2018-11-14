@@ -1,5 +1,5 @@
 v1.1.4.4
-- [Bugfix] for phone number/email login (now you can login with phone/email to as well)
+- [Bugfix] for phone number/email login (now you can login with phone/email to as well) (spectial thanks to [@learn-itnow](https://github.com/learn-itnow) for his help)
 
 v1.1.4.3
 - [Update] PaginationParameters, change NextId to NextMaxId
