@@ -1,3 +1,8 @@
+v1.1.5.1
+- [Add] to VerifyEmailByVerificationUriAsync to AccountProcessor
+- [Add] DeleteDirectThreadAsync to MessagingProcessor
+- [Add] DeleteSelfMessageAsync to MessagingProcessor
+
 v1.1.5.0
 - [Bugfix] for GetUserAsync
 - [Add] user tags support to UploadPhotoAsync
