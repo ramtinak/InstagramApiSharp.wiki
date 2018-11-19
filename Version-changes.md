@@ -1,3 +1,13 @@
+v1.1.5.2
+- [Add] ability to request verification code again (thx to [@sh2ezo](https://github.com/sh2ezo) for PR)
+- [Support] NetStandard 1.3
+- [Update] InstaRecentActivityConverter
+- [Add] PaginationParameters support to GetCollectionsAsync
+- [Rename] GetCollectionAsync to GetSingleCollectionAsync
+- [Add] PaginationParameters support to GetSingleCollectionAsync
+- [Add] GetLocationInfoAdd GetLocationInfo to LocationProcessor to LocationProcessor
+- [Add] EditCollectionAsync to CollectionProcessor
+
 v1.1.5.1
 - [Add] to VerifyEmailByVerificationUriAsync to AccountProcessor
 - [Add] DeleteDirectThreadAsync to MessagingProcessor
