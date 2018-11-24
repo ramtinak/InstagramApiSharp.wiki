@@ -1,3 +1,9 @@
+v1.1.6.1
+- [Bugfix] for GetFollowingRecentActivityFeedAsync pagination [now works correctly]
+- [Add] new UploadAlbumAsync (check [#95 issue](https://github.com/ramtinak/InstagramApiSharp/issues/95))
+- [Add] GetBlockedMediasAsync to MediaProcessor
+- [Add] GetMediaByIdsAsync to MediaProcessor for getting multiple medias
+
 v1.1.6.0
 - [Bugfix] for GetFollowingRecentActivityFeedAsync pagination
 - [Add] InstaImageUpload class (use this for uploading photo/album from now)
