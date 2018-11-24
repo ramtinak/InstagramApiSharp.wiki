@@ -52,4 +52,9 @@ var InstaApi = InstaApiBuilder.CreateBuilder()
     .SetDevice(device)
     .Build();
 ```
+OR
+```C#
+InstaApi.SetDevice(device);
+```
+
 
