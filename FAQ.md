@@ -10,6 +10,9 @@ So you can use our library in WPF, Winform, UWP, ASP.NET Mvc and ASP.NET Core , 
 Yes, you can create new account with email and phone number with this library.
 Check [Create new account page](https://github.com/ramtinak/InstagramApiSharp/wiki/Create-new-account).
 
+#### I can't create new account, I can create new account but it's disabled after creating new one. What should I do?
+I don't know, Please don't open new issue about creating new account, because I'm gonna close it immediately!
+
 ### Is it possible to login with Facebook?
 [InstagramApiSharp](https://github.com/ramtinak/InstagramApiSharp/) is not supports facebook login as a built-in feature, but you can login with facebook via some helps that our library gives you.
 
