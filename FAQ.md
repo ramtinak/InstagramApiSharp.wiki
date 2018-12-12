@@ -1,7 +1,7 @@
 ### How many platform [InstagramApiSharp](https://github.com/ramtinak/InstagramApiSharp/) supports?
 We support:
 * .net framework v4.5.2 and newer
-* .net standard v2.0 and newer
+* .net standard v1.6 and v2.0 and newer
 * .net core (uwp) build 14393 and newer
 
 So you can use our library in WPF, Winform, UWP, ASP.NET Mvc and ASP.NET Core , Xamarin.
