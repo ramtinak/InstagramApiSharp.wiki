@@ -15,7 +15,7 @@ v1.2.0
 
 
 v1.1.6.2
-- [Fix] A change in builder to made it IoC/DI compatible
+- [Update] A change in builder to made it IoC/DI compatible
 
 v1.1.6.1
 - [Bugfix] for GetFollowingRecentActivityFeedAsync pagination [now works correctly]
