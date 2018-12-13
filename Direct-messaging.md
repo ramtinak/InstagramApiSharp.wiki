@@ -173,7 +173,7 @@ var directProfile = await InstaApi
 
 ### Other notes
 #### For a single item of a thread:
-A message can have different types, [InstagramApiSharp](https://github.com/ramtinak/InstagramApiSharp/) supports 13 different type.
+A message can have different types, [InstagramApiSharp](https://github.com/ramtinak/InstagramApiSharp/) supports 15 different type.
 
 note: first item(message) of a thread:
 ```C#
@@ -190,8 +190,10 @@ var firstItem = firstThread.Items.FirstOrDefault();
 9. if `firstItem.ItemType` was `Profile` then you should get `firstItem.ProfileMedia` property.
 10. if `firstItem.ItemType` was `Placeholder` then you should get `firstItem.Placeholder` property.
 11. if `firstItem.ItemType` was `Location` then you should get `firstItem.LocationMedia` property.
-12. if `firstItem.ItemType` was `FelixShare` then you should get `firstItem.FelixShareMedia` property. (this is for instagram tv shared video)
-13. if `firstItem.ItemType` was `ReelShare` then you should get `firstItem.ReelShareMedia` property. 
+12. if `firstItem.ItemType` was `FelixShare` then you should get `firstItem.FelixShareMedia` property. (this is for instagram tv shared video) (api version v61 or newer is required)
+13. if `firstItem.ItemType` was `ReelShare` then you should get `firstItem.ReelShareMedia` property.
+14. if `firstItem.ItemType` was `VoiceMedia` then you should get `firstItem.VoiceMedia` property. (api version v74 or newer is required)
+15. if `firstItem.ItemType` was `AnimatedMedia` then you should get `firstItem.AnimatedMedia` property. (api version v74 or newer is required)
 
 You can check this quick sample: [Direct messaging example class](https://github.com/ramtinak/InstagramApiSharp/blob/master/samples/Examples/Samples/Messaging.cs)
 
