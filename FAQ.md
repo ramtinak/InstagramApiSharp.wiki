@@ -57,6 +57,9 @@ or
 InstaApi.SetRequestDelay(RequestDelay.Empty());
 ```
 
+### Is there any Visual Basic .NET (VB.NET) sample?
+Yes, check [VBExample](https://github.com/ramtinak/InstagramApiSharp/tree/master/samples/VBExample)
+
 ### Is there any Universal Windows Platform(UWP) sample for save/load session?
 Yes, you can check [UwpExample](https://github.com/ramtinak/InstagramApiSharp/tree/master/samples/UwpExample).
 
