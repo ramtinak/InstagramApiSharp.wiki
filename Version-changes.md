@@ -1,3 +1,6 @@
+v1.2.0.1
+- [Bugfix] for recent activities return following activities
+
 v1.2.0
 - [Add] ISessionHandler for save/load session to IInstaApiBuilder (thx to [@estgold](https://github.com/estgold) for PR)
 - [Bugfix] for GetSecuritySettingsInfoAsync
@@ -9,7 +12,7 @@ v1.2.0
 - [Rename] GetBlockedStorySharingUsersStory to GetBlockedUsersFromStoriesAsync
 - [Add] voice message support to direct thread item (Api version v74 or newer is required => `InstaApi.SetApiVersion(InstaApiVersionType.Version74)`)
 - [Add] animated image (gif) message support to direct thread item (Api version v74 or newer is required => `InstaApi.SetApiVersion(InstaApiVersionType.Version74)`)
-- [Bugfix] Recent activities return following activities
+
 
 v1.1.6.2
 - [Fix] A change in builder to made it IoC/DI compatible
