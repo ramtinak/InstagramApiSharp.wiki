@@ -1,9 +1,9 @@
 v1.2.0
-- [Add] ISessionHandler for save/load session to IInstaApiBuilder
+- [Add] ISessionHandler for save/load session to IInstaApiBuilder (thx to [@estgold](https://github.com/estgold) for PR)
 - [Bugfix] for GetSecuritySettingsInfoAsync
 - [Add] GetBlockedUsersAsync to UserProcessor
 - [Add] SwitchToPersonalAccountAsync to AccountProcessor
-- [Add] SetHttpRequestProccesor in IInstaApiBuilder
+- [Add] SetHttpRequestProccesor in IInstaApiBuilder (thx to [@estgold](https://github.com/estgold) for PR)
 - [Add] GetRecoveryOptionsAsync to IInstaApi
 - [Bugfix] for VerifyCodeForChallengeRequireAsync
 - [Rename] GetBlockedStorySharingUsersStory to GetBlockedUsersFromStoriesAsync
