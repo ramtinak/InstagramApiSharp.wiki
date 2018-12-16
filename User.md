@@ -94,6 +94,11 @@ var followUser = await InstaApi.UserProcessor.FollowUserAsync(1647718432);
 var unfollowUser = await InstaApi.UserProcessor.UnFollowUserAsync(1647718432);
 ```
 
+### How can I get blocked user list of current user?
+```C#
+var blockedUsers = await InstaApi.UserProcessor.GetBlockedUsersAsync(PaginationParameters.MaxPagesToLoad(1));
+```
+
 ### How can I block a user?
 ```C#
 var blockUser = await InstaApi.UserProcessor.BlockUserAsync(1647718432);
