@@ -3,13 +3,17 @@ All shopping functions is available in `IInstaApi.ShoppingProcessor`.
 ### Can I get shopping medias for an specific user?
 Yes, you can use this function:
 ```C#
-Task<IResult<InstaMediaList>> GetUserShoppableMediaAsync(string username, PaginationParameters paginationParameters);
+Task<IResult<InstaMediaList>>
+ GetUserShoppableMediaAsync(string username,
+   PaginationParameters paginationParameters);
 ```
 
 ### Can I get product information?
 Yes, you can use this function:
 ```C#
-Task<IResult<InstaProductInfo>> GetProductInfoAsync(long productId, string mediaPk, int deviceWidth = 720);
+Task<IResult<InstaProductInfo>>
+ GetProductInfoAsync(long productId,
+   string mediaPk, int deviceWidth = 720);
 ```
 
 ### Is there any function for shopping?
