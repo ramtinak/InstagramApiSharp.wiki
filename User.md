@@ -1,3 +1,5 @@
+You can find all user functions in [IInstaApi.UserProcessor](https://github.com/ramtinak/InstagramApiSharp/blob/master/src/InstagramApiSharp/API/Processors/IUserProcessor.cs) class.
+
 There are many functions exists for user. You can see some of it in here:
 
 ### How can I get current user information?
