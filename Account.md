@@ -1,4 +1,4 @@
-Account functions is in [IInstaApi.AccountProcessor](https://github.com/ramtinak/InstagramApiSharp/blob/master/src/InstagramApiSharp/API/Processors/AccountProcessor.cs) class. 
+Account functions is in [IInstaApi.AccountProcessor](https://github.com/ramtinak/InstagramApiSharp/blob/master/src/InstagramApiSharp/API/Processors/IAccountProcessor.cs) class. 
 
 Note: this is related to your own account. you can do these jobs with this class:
 
