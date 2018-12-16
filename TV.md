@@ -1,6 +1,6 @@
 [InstagramApiSharp](https://github.com/ramtinak/InstagramApiSharp/) supports Instagram TV (ig tv).
 
-You can find all TV functions in `IInstaApi.TVProcessor`.
+You can find all ig tv functions in [IInstaApi.TVProcessor](https://github.com/ramtinak/InstagramApiSharp/blob/master/src/InstagramApiSharp/API/Processors/ITVProcessor.cs) class.
 
 ### How can I get popular and suggested TV channels?
 This API is TV Guide, here with this function you can get your own channel and other channels:
