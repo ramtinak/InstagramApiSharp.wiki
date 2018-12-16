@@ -1,6 +1,6 @@
 [InstagramApiSharp](https://github.com/ramtinak/InstagramApiSharp/) supports Business accounts.
 
-You can find all business functions in `IInstaApi.BusinessProcessor`.
+You can find all business functions in [IInstaApi.BusinessProcessor](https://github.com/ramtinak/InstagramApiSharp/blob/master/src/InstagramApiSharp/API/Processors/IBusinessProcessor.cs) class.
 
 ### How can I get my business account information?
 ```C# 
