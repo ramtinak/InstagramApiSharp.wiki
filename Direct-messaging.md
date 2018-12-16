@@ -1,3 +1,5 @@
+You can find all direct messaging functions in [IInstaApi.MessagingProcessor](https://github.com/ramtinak/InstagramApiSharp/blob/master/src/InstagramApiSharp/API/Processors/IMessagingProcessor.cs) class.
+
 ### How can I get inbox?
 ```C#
 var inbox = await InstaApi.MessagingProcessor
