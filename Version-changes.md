@@ -1,3 +1,16 @@
+v1.3.0.0
+- [Add] SendDirectLinks with recipients and threadId to MessagingProcessor (thx to [@estgold](https://github.com/estgold) for PR)
+- [Add] ArchiveMediaAsync to MediaProcessor
+- [Add] UnArchiveMediaAsync to MediaProcessor
+- [Add] GetArchivedMediaAsync to MediaProcessor
+- [Add] GetPresenceOptionsAsync to AccountProcessor
+- [Add] EnablePresenceAsync to AccountProcessor
+- [Add] DisablePresenceAsync to AccountProcessor
+- [Add] BlockUserCommentingAsync to CommentProcessor
+- [Add] UnblockUserCommentingAsync to CommentProcessor
+- [Add] GetBlockedCommentersAsync to CommentProcessor
+- [Update] FriendshipStatus property in GetUserAsync
+
 v1.2.0.1
 - [Bugfix] for recent activities return following activities
 
