@@ -1,3 +1,8 @@
+v1.3.1.0
+- [Add] set/get timezone and timezone offset 
+- [Bugfix] for MarkDirectThreadAsSeenAsync (thx to [@burak1000](https://github.com/burak1000) for report)
+- [Add] PaginationParameters to SearchPlacesAsync
+
 v1.3.0.0
 - [Add] SendDirectLinks with recipients and threadId to MessagingProcessor (thx to [@estgold](https://github.com/estgold) for PR)
 - [Add] ArchiveMediaAsync to MediaProcessor
