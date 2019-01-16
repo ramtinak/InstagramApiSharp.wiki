@@ -1,3 +1,7 @@
+v1.3.1.8
+- [Add] refresh to timeline feed
+- [Bugfix] for LoginWithCookiesAsync
+
 v1.3.1.7
 - [Add] support for postlives
 - [Add] like in directs
