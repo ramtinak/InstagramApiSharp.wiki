@@ -1,3 +1,16 @@
+v1.3.2.0
+- [Add] Api Version 76
+- [Set] api version v76 as default (for new logins)
+- [Update] GetStatisticsAsync
+- [Update] highlight values
+- [Add] SendDirectHashtagAsync to MessagingProcessor
+- [Add] SendDirectHashtagToRecipientsAsync to MessagingProcessor
+- [Add] support Hashtag message in direct threads
+- [Add] support LiveViewerInvite in direct message
+- [Add] ShareLiveToDirectThreadAsync to LiveProcessor
+- [Add] ShareLiveToDirectRecipientAsync to LiveProcessor
+- [Update] GetUserTimelineFeedAsync
+
 v1.3.1.8
 - [Add] refresh to timeline feed
 - [Bugfix] for LoginWithCookiesAsync
