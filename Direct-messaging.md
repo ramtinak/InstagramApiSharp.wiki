@@ -175,7 +175,7 @@ var directProfile = await InstaApi
 
 ### Other notes
 #### For a single item of a thread:
-A message can have different types, [InstagramApiSharp](https://github.com/ramtinak/InstagramApiSharp/) supports 15 different type.
+A message can have different types, [InstagramApiSharp](https://github.com/ramtinak/InstagramApiSharp/) supports 17 different type.
 
 note: first item(message) of a thread:
 ```C#
@@ -196,6 +196,8 @@ var firstItem = firstThread.Items.FirstOrDefault();
 13. if `firstItem.ItemType` was `ReelShare` then you should get `firstItem.ReelShareMedia` property.
 14. if `firstItem.ItemType` was `VoiceMedia` then you should get `firstItem.VoiceMedia` property. (api version v74 or newer is required)
 15. if `firstItem.ItemType` was `AnimatedMedia` then you should get `firstItem.AnimatedMedia` property. (api version v74 or newer is required)
+16. if `firstItem.ItemType` was `Hashtag` then you should get `firstItem.HashtagMedia` property.
+17. if `firstItem.ItemType` was `LiveViewerInvite` then you should get `firstItem.LiveViewerInvite` property. (shared live broadcast)
 
 You can check this quick sample: [Direct messaging example class](https://github.com/ramtinak/InstagramApiSharp/blob/master/samples/Examples/Samples/Messaging.cs)
 
