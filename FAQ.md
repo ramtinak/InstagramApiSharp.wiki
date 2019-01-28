@@ -79,6 +79,9 @@ No, Instagram doesn't support pagination for media liker endpoint.
 ### Is it possible to use Push notifications?
 No, I don't want to add this option by myself. if anyones done it and send a PR, it will be merged.
 
+### I got `Transcode not finished yet` or `Timeout exception` while uploading video or video album.
+This when happens that video is not converted yet by instagram. You should following this step [#131](https://github.com/ramtinak/InstagramApiSharp/issues/131#issuecomment-455891972) 
+
 
 ## Errors
 
