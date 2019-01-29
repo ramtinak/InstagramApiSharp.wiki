@@ -1,3 +1,35 @@
+v1.3.3.0
+- [Bugfix] for followers and followings get functions
+- [Bugfix] for SendGetRequestAsync
+- [Bugfix] for GetTopHashtagMediaListAsync (thx to [@huseyinkarael](https://github.com/huseyinkarael) for report)
+- [Bugfix] for GetRecentHashtagMediaListAsync (thx to [@huseyinkarael](https://github.com/huseyinkarael) for report)
+- [Bugfix] for GetArchivedMediaAsync pagination
+- [Bugfix] for GetUserTagsAsync (thx to [@hamidrh](https://github.com/hamidrh) for bugfix)
+- [Rename] GetLikeFeedAsync to GetLikedFeedAsync
+- [Rename] SendLikeAsync to SendDirectLikeAsync
+- [Add] GetUserFollowersByIdAsync to UserProcessor
+- [Add] GetUserFollowingByIdAsync to UserProcessor 
+- [Add] SaveMediaAsync to MediaProcessor
+- [Add] UnSaveMediaAsync to MediaProcessor
+- [Add] GetSavedFeedAsync to FeedProcessor
+- [Add] support story question in InstaStoryItem
+- [Add] GetUserShoppableMediaByIdAsync to ShoppingProcessor
+- [Add] GetUserMediaByIdAsync to UserProcessor
+- [Add] GetBestFriendsAsync to UserProcessor
+- [Add] GetBestFriendsSuggestionsAsync to UserProcessor
+- [Add] AddBestFriendsAsync to UserProcessor
+- [Add] DeleteBestFriendsAsync to UserProcessor
+- [Update] GetUserTagsAsync pagination
+- [Update] GetTagFeedAsync pagination
+- [Update] GetUserTimelineFeedAsync pagination
+- [Update] GetSavedFeedAsync
+- [Update] GetLikedFeedAsync pagination
+- [Update] GetRecentHashtagMediaListAsync pagination
+- [Update] GetTopHashtagMediaListAsync pagination
+- [Update] ApproveDirectPendingRequestAsync
+- [Update] GetUserShoppableMediaAsync pagination
+- [Update] GetUserShoppableMediaAsync pagination
+
 v1.3.2.3
 - [Bugfix] for Blocked users
 - [Add] SendDirectProfileToRecipientsAsync
