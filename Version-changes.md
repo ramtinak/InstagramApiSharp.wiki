@@ -1,3 +1,7 @@
+v1.3.2.3
+- [Bugfix] for Blocked users
+- [Add] SendDirectProfileToRecipientsAsync
+
 v1.3.2.2
 - [Bugfix] for user activities timespan
 - [Add] support for story sliders
