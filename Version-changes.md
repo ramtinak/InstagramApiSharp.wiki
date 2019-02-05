@@ -1,3 +1,10 @@
+v1.3.3.1
+- [Add] ShareMediaAsStoryAsync to StoryProcessor
+- [Add] HasViewerSaved property to InstaMedia
+- [Add] converters for all live broadcast classes
+- [Add] pagination to GetDiscoverTopLiveAsync
+- [Add] LoginWithFacebookAsync to IInstaApi
+
 v1.3.3.0
 - [Bugfix] for followers and followings get functions
 - [Bugfix] for SendGetRequestAsync
