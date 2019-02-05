@@ -1,3 +1,21 @@
+v1.3.3.2
+- [Add] InstaStoryFriendshipStatus class
+- [Update] GetStoryFeedAsync
+- [Update] GetUserStoryAsync
+- [Update] GetFullUserInfoAsync
+- [Update] GetFriendshipStatusAsync
+- [Update] BlockUserAsync/UnBlockUserAsync
+- [Update] IgnoreFriendshipRequestAsync
+- [Update] HideMyStoryFromUserAsync/UnHideMyStoryFromUserAsync
+- [Update] MuteFriendStoryAsync/UnMuteFriendStoryAsync
+- [Update] MuteUserMediaAsync/UnMuteUserMediaAsync
+- [Update] FollowUserAsync/UnFollowUserAsync
+- [Update] InstaStory.FriendshipStatus (support muting)
+- [Update] InstaFullUserInfo.UserDetail.FriendshipStatus
+- [Update] InstaStoryFeed.Broadcasts
+- [Update] InstaStoryFeed.PostLives
+- [Update] InstaReelFeed.FriendshipStatus
+
 v1.3.3.1
 - [Add] ShareMediaAsStoryAsync to StoryProcessor
 - [Add] HasViewerSaved property to InstaMedia
