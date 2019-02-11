@@ -1,3 +1,15 @@
+v1.3.3.3
+- [Bugfix] for GetUserFollowersAsync
+- [Bugfix] for GetUserFollowingAsync
+- [Rename] GetLocationFeedAsync to GetLocationStoriesAsync
+- [Rename] InstaHashtagMediaList to InstaSectionMediaList
+- [Add] some new properties to PaginationParameters
+- [Add] GetTopLocationFeedsAsync to LocationProcessor 
+- [Add] GetRecentLocationFeedsAsync to LocationProcessor
+- [Add] GetAccountDetailsAsync to BusinessProcessor
+- [Update] GetRecentHashtagMediaListAsync pagination 
+- [Update] GetUserTimelineFeedAsync pull refresh
+
 v1.3.3.2
 - [Add] InstaStoryFriendshipStatus class
 - [Update] GetStoryFeedAsync
