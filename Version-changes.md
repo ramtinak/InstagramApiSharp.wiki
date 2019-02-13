@@ -1,3 +1,12 @@
+v1.3.3.4
+- [Update] InstaUserInfo (thx to [@RowanFazio](https://github.com/rowanFazio) for PR)
+- [Change] InstaStory.Items to InstaStoryItem
+- [Add] StoryQuestionsResponderInfos property to InstaStoryItem
+- [Add] Countdowns property to InstaStoryItem
+- [Add] ImportedTakenAt property to InstaStoryItem
+- [Add] AnswerToStoryQuestionAsync to StoryProcessor
+- [Add] support for Mentions in InstaStoryUploadOptions
+
 v1.3.3.3
 - [Bugfix] for GetUserFollowersAsync
 - [Bugfix] for GetUserFollowingAsync
