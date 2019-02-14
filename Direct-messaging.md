@@ -187,7 +187,8 @@ var firstItem = firstThread.Items.FirstOrDefault();
 4. if `firstItem.ItemType` was `Link` then you should get `firstItem.LinkMedia` property.
 5. if `firstItem.ItemType` was `Media` then you should get `firstItem.Media` property.
 6. if `firstItem.ItemType` was `StoryShare` then you should get `firstItem.StoryShare` property.
-7. if `firstItem.ItemType` was `RavenMedia` then you should get `firstItem.RavenMedia` property.
+7. if `firstItem.ItemType` was `RavenMedia` then you should get `firstItem.VisualMedia` property.
+  Note: if you are using API version lower than 61, you must get `firstItem.RavenMedia` property instead.
 8. if `firstItem.ItemType` was `ActionLog` then you should get `firstItem.ActionLog` property.
 9. if `firstItem.ItemType` was `Profile` then you should get `firstItem.ProfileMedia` property.
 10. if `firstItem.ItemType` was `Placeholder` then you should get `firstItem.Placeholder` property.
