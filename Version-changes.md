@@ -1,3 +1,11 @@
+v1.3.3.5
+- [Bugfix] for GetDirectInboxThreadAsync pagination (thx to [@Hoaas](https://github.com/hoaas) for report)
+- [Add] VisualMedia support in direct thread item (check #174 issue) (thx to [@aspmaker](https://github.com/aspmaker) for report)
+- [Add] ActionBlockEnd to ResultInfo (Displaying ActionBlock end date. Used For awaiting liking etc.) (thx to [@mihey8800](https://github.com/mihey8800) for PR)
+- [Add] Videos property to InstaInboxMedia (direct media item)
+- [Update] direct item Users and LeftUsers models class
+- [Remove] StartFromId function from PaginationParameters class (use StartFromMaxId instead)
+
 v1.3.3.4
 - [Update] InstaUserInfo (thx to [@RowanFazio](https://github.com/rowanFazio) for PR)
 - [Change] InstaStory.Items to InstaStoryItem
