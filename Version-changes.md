@@ -1,3 +1,11 @@
+v1.3.4.1
+- [Bugfix] for UploadStoryPhotoWithUrlAsync
+- [Bugfix] for ProductTags (thx to [@tommasoceschia](https://github.com/tommasoceschia) for report)
+- [Add] some new properties to InstaProduct class
+- [Add] support for Questions in InstaStoryUploadOptions
+- [Update] facebook login function
+- [Update] story slider
+
 v1.3.4.0
 - [Add] IWebProcessor to IInstaApi (instagram web api for account data)
 - [Add] GetAccountInfoAsync to WebProcessor
