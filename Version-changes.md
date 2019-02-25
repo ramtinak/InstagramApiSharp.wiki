@@ -1,3 +1,7 @@
+v1.3.4.2
+- [Bugfix] for InstaRecentActivityConverter timestamp for different cultures [ by [@estgold](https://github.com/estgold) ]
+- [Bugfix] for media products (thx to [@tommasoceschia](https://github.com/tommasoceschia) for report)
+
 v1.3.4.1
 - [Bugfix] for UploadStoryPhotoWithUrlAsync
 - [Bugfix] for ProductTags (thx to [@tommasoceschia](https://github.com/tommasoceschia) for report)
