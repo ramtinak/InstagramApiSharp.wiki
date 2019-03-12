@@ -1,3 +1,9 @@
+v1.3.4.5
+- [Add] GetLoggedInChallengeDataInfoAsync to IInstaApi
+- [Add] AcceptChallengeAsync to IInstaApi [THIS IS ME feature]  (check [#204](https://github.com/ramtinak/InstagramApiSharp/issues/#204))
+- [Bugfix] for highlights media converter
+- [Bugfix] for challenge response for logged in user
+
 v1.3.4.4
 - [Bugfix] for login with 2FA enabled (thx to [@vivan-snapretail](https://github.com/vivan-snapretail) for report)
 - [Add] Dashmanifest property for postlive
