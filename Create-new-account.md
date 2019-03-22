@@ -7,7 +7,7 @@ There are 4 step you should do for create new account.
 
 Note: for example this is our credential and information:
 ```C#
-var phoneNumber = "989174314006"; // your phone number with country code
+var phoneNumber = "989123456789"; // your phone number with country code
 var username = "rmt4006";
 var password = "rmt12345678";
 var firstName = "Ramtin";
