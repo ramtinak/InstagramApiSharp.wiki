@@ -1,3 +1,12 @@
+v1.3.4.6
+- [Bugfix] for slider emoji in story upload
+- [Add] CropWidth and CropHeight as parameter for CreateHighlightFeedAsync (thx to [@szokeptr](https://github.com/szokeptr))
+- [Add] LastPermanentItem property to InstaDirectInboxThread by [@estgold](https://github.com/estgold)
+- [Add] RelatedHashtags to GetTopHashtagMediaListAsync 
+- [Update] GetTopHashtagMediaListAsync
+- [Update] GetRecentHashtagMediaListAsync
+- [Update] api version to 86.0.0.24.87 (it's default now)
+
 v1.3.4.5
 - [Add] GetLoggedInChallengeDataInfoAsync to IInstaApi
 - [Add] AcceptChallengeAsync to IInstaApi [THIS IS ME feature]  (check [#204](https://github.com/ramtinak/InstagramApiSharp/issues/#204))
