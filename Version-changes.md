@@ -1,3 +1,7 @@
+v1.3.5.0
+- [Add] UserTag support in InstaVideoUpload (video upload with user tags)
+- [Add] video usertags support for uploading album
+
 v1.3.4.6
 - [Bugfix] for slider emoji in story upload
 - [Add] CropWidth and CropHeight as parameter for CreateHighlightFeedAsync (thx to [@szokeptr](https://github.com/szokeptr))
