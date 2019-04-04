@@ -1,3 +1,7 @@
+v1.4.0.0
+- [Add] GetTopicalExploreFeedAsync to FeedProcessor (new explore page)
+	Supports explore categories, ig tv videos
+
 v1.3.5.0
 - [Add] UserTag support in InstaVideoUpload (video upload with user tags)
 - [Add] video usertags support for uploading album
