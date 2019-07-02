@@ -1,3 +1,6 @@
+v1.4.0.1
+- Change license to MIT
+
 v1.4.0.0
 - [Add] GetTopicalExploreFeedAsync to FeedProcessor (new explore page)
 	Supports explore categories, ig tv videos
