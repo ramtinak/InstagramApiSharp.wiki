@@ -1,3 +1,11 @@
+v1.5.0.0
+- [Update] api version and signature key to v126.0.0.25.121
+- [Update] Headers and constants
+- [Update] GetUserTimelineFeedAsync, Constants and some others
+- [Update] a lot of things related to login and other things
+- [Add] SendRequestsBeforeLoginAsync to InstaApi
+- [Add] SendRequestsAfterLoginAsync to InstaApi
+
 v1.4.0.1
 - Change license to MIT
 
