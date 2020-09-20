@@ -17,18 +17,7 @@ var httpClientHandler = new HttpClientHandler()
 {
     Proxy = proxy,
 };
-bool needServerAuthentication = false;
-// Omit this part if you don't need to authenticate with the web server:
-if (needServerAuthentication)
-{
-    httpClientHandler.PreAuthenticate = true;
-    httpClientHandler.UseDefaultCredentials = false;
 
-    // *** These creds are given to the web server, not the proxy server ***
-    httpClientHandler.Credentials = new NetworkCredential(
-        userName: "serverUserName",
-        password: "serverPassword");
-}
 var InstaApi = InstaApiBuilder.CreateBuilder()
                 //// Setting up Instagram credentials
                 //.SetUser(userSession)
