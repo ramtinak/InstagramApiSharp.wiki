@@ -90,7 +90,28 @@ This issue is related to login, if you across this error, you need to re-login y
 
 I've an bugfix for this https://github.com/ramtinak/InstagramApiSharp/commit/c44e2b3ed76fe209a83d88183f8d9de329aa2399 while you are calling `LoginAsync`, so you won't be across to this error, while you calling `LoginAsync` function
 
+### What is Feedback required or`feedback_required` ?
+`feedback_required` means that you are blocked from doing something in Instagram, It might be comment/caption or like/unlike or follow/unfollow or save/unsave media or even direct APIs.
 
+For example this response says that got blocked from commenting:
+```
+  {
+    "message": "feedback_required",
+    "comment_error_key": "comment_si_blocked",
+    "spam": true,
+    "feedback_title": "Try Again Later",
+    "feedback_message": "We restrict certain activity to protect our community. Tell us if you think we made a mistake.",
+    "feedback_url": "repute/report_problem/instagram_comment/",
+    "feedback_appeal_label": "Report problem",
+    "feedback_ignore_label": "OK",
+    "feedback_action": "report_problem",
+    "status": "fail"
+  }
+```
+`comment_error_key` filled with `comment_si_blocked` .
+Response errors might different response in different situations. In somewhere errors placed in `error_type` property.
+
+Can I fix it? Yes, the simplest way is that you have a fresh new login (re-login) and save your session[state file] again.
 
 ### What is challenge required? or `checkpoint_challenge_required`
 Challenge require error when appears that you are try to login multiple times with different devices.
