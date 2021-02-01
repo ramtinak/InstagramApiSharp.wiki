@@ -1,3 +1,8 @@
+v1.5.0.2
+- [Bugfix] Fix ChangeProfilePictureAsync in AccountProcessor [ by @juliendu11 ]
+- [Bugfix] for parsing `created_at_utc` in comments [ by @Anushiravani ]
+- [Add] additional error handlers  [ by @fatihdumanli ]
+
 v1.5.0.1
 - [Bugfix] for adding header
 
