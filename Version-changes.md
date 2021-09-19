@@ -1,3 +1,14 @@
+v1.7.0 release [ Public Version ]
+- [Drop support] for .NETFramework 4.5.2 and .NETStandard 1.3
+- [Update] api version to v180.0.0.31.119
+- [Update] library to recent changes in Instagram
+- [Update] LoginAsync
+- [Update] TwoFactorLoginAsync
+- [Update] LoginWithFacebookAsync
+- [Update] VerifyCodeForChallengeRequireAsync
+- [Update] ChangePasswordAsync
+- [Update] GetCurrentUserAsync [ thx to @u8989332 ]
+
 v1.6.0 release [ Public Version ]
 - [Add] support for NETFramework4.6.1
 - [Add] GetEncryptedPassword to ExtensionHelper for .NETFramework 4.6.1 or newer and NETStandard 2.0 or newer
