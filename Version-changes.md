@@ -1,3 +1,8 @@
+v1.7.1 release [ Public Version ]
+- [Bugfix] for GetUserMediaAsync, GetUserMediaByIdAsync [ thx to @bynifaciy ]
+- [Bugfix] for GetUserAsync
+- [Bugfix] for GetDirectInboxThreadAsync
+
 v1.7.0 release [ Public Version ]
 - [Drop support] for .NETFramework 4.5.2 and .NETStandard 1.3
 - [Update] api version to v180.0.0.31.119
