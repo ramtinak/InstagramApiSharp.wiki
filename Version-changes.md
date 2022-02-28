@@ -1,5 +1,5 @@
 v1.7.2 release [ Public Version ]
-- [Update] TwoFactorLoginAsync ( thx to @@bman46 )
+- [Update] TwoFactorLoginAsync ( thx to @bman46 )
 
 v1.7.1 release [ Public Version ]
 - [Bugfix] for GetUserMediaAsync, GetUserMediaByIdAsync [ thx to @bynifaciy ]
