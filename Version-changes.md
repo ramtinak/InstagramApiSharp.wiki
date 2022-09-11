@@ -1,3 +1,9 @@
+v1.7.3 [ Public Version Release ]
+- [Bugfix] for ChangePasswordAsync ( thx to @behi1ty for report )
+- [Add] checkpoint required error ( thx to @bman46 )
+- [Update] GenerateUploadId
+- [Tiny update] for ChallengeLoginInfo/TwoFactorLoginInfo
+
 v1.7.2 release [ Public Version ]
 - [Update] TwoFactorLoginAsync ( thx to @bman46 )
 
