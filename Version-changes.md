@@ -1,3 +1,22 @@
+v1.8.0 release [ Public Version ]
+- [Add] support for reels media
+- [Add] support for uploading reels
+- [Add] 261 api version
+- [Add] LikeStoryAsync/UnLikeStoryAsync to StoryProcessor
+- [Add] support for uploading story link
+- [Add] support for story link
+- [Add] ValidateUriAsync to StoryProcessor
+- [Bugfix] for GenerateUploadId()
+- [Fix] issue with auto_expand_chaining null (#597) by @bman46
+	* Update depends
+	* Fix null value exception
+	* Allow null value instead
+	* Remove excess using
+
+- [Update] all thread client_context functions
+- [Update] SendDirectPhotoAsync to latest version
+- [Update] LiveProcessor.CreateAsync
+
 v1.7.3 [ Public Version Release ]
 - [Bugfix] for ChangePasswordAsync ( thx to @behi1ty for report )
 - [Add] checkpoint required error ( thx to @bman46 )
