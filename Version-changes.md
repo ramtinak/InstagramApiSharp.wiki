@@ -1,3 +1,10 @@
+v1.8.1 [Public Version]
+- [Add] .NET6.0 and .NET8.0 support
+- [Add] RemoveBioLinksAsync to AccountProcessor
+- [Add] AddOrUpdateBioLinkAsync to AccountProcessor
+- [Remove] csrftoken and cookies usage
+- [Exclude] BouncyCastle library for .NET6.0 or .NET8.0 frameworks
+
 v1.8.0 release [ Public Version ]
 - [Add] support for reels media
 - [Add] support for uploading reels
